@@ -1,3 +1,1 @@
-# Game Documentation
-
-## GPhaseSystem
+# GPhaseSystem
