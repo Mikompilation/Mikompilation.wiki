@@ -1,6 +1,6 @@
 # GPhaseSystem
 
-The gaame uses a `GPhaseSystem` to split the logic of game sections. 
+The gaame uses a `GPhaseSystem` to split the logic into game sections. 
 
 ## GPhase Layers
 
